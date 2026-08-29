@@ -1,0 +1,165 @@
+:root {
+    --ink: #26354d;
+    --blue: #3d8df5;
+    --purple: #7267e8;
+    font-family: "Trebuchet MS", "Segoe UI", sans-serif;
+    color: var(--ink);
+}
+
+.signup-background {
+    background: linear-gradient(135deg, #eef2ff 0%, #e5f5fa 48%, #f8f0ff 100%);
+}
+
+.signup-card {
+    max-width: 1040px;
+    min-height: 680px;
+}
+
+.progress-panel {
+    position: relative;
+    overflow: hidden;
+    min-height: 680px;
+    background: linear-gradient(155deg, #5369ee, #7855d6);
+}
+
+.brand-mark {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    border: 2px solid rgb(255 255 255 / 55%);
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.step-list {
+    position: relative;
+    z-index: 2;
+}
+
+.step-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+    margin-bottom: 30px;
+    opacity: 0.55;
+}
+
+.step-item.active,
+.step-item.complete {
+    opacity: 1;
+}
+
+.step-number {
+    display: grid;
+    place-items: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid rgb(255 255 255 / 60%);
+    border-radius: 50%;
+    font-weight: 700;
+}
+
+.step-item.active .step-number {
+    color: var(--purple);
+    background: #fff;
+}
+
+.step-item strong,
+.step-item small {
+    display: block;
+}
+
+.step-item small {
+    margin-top: 3px;
+    font-size: 12px;
+    opacity: 0.8;
+}
+
+.abstract-art {
+    position: absolute;
+    right: -70px;
+    bottom: -65px;
+    width: 270px;
+    height: 270px;
+    border: 1px solid rgb(255 255 255 / 20%);
+    border-radius: 50%;
+    transform: rotate(-20deg);
+}
+
+.abstract-art span {
+    position: absolute;
+    border: 1px solid rgb(255 255 255 / 22%);
+    border-radius: 50%;
+}
+
+.abstract-art span:nth-child(1) {
+    inset: 28px;
+}
+
+.abstract-art span:nth-child(2) {
+    inset: 58px;
+}
+
+.abstract-art span:nth-child(3) {
+    inset: 88px;
+}
+
+.form-page h2 {
+    margin-bottom: 10px;
+    color: var(--ink);
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.page-intro {
+    max-width: 570px;
+    margin-bottom: 34px;
+    color: #7b8798;
+}
+
+.form-label {
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.form-label span {
+    margin-left: 3px;
+    color: #ed6a82;
+}
+
+.form-control,
+.form-select {
+    min-height: 46px;
+    border-color: #d9e0ea;
+    border-radius: 7px;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 0.2rem rgb(61 141 245 / 15%);
+}
+
+@media (max-width: 991px) {
+
+    .signup-card,
+    .progress-panel {
+        min-height: auto;
+    }
+
+    .progress-panel {
+        padding-bottom: 42px !important;
+    }
+
+    .step-item {
+        display: inline-flex;
+        margin: 0 18px 0 0;
+    }
+
+    .abstract-art {
+        display: none;
+    }
+}
